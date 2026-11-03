@@ -1,67 +1,46 @@
-# 👋 Hi, I'm C yukthadeepthi
+# Hi, I'm C. Yuktha Deepthi
 
-🚀 Embedded AI Engineer | Edge AI & TinyML | Firmware Developer (STM32, ESP32) | IoT Systems  
+**Embedded Firmware Engineer | Embedded C | STM32 | ESP32 | Microcontrollers**
 
----
+I'm an M.Tech graduate in VLSI & Embedded Systems from IIIT Guwahati with hands-on experience in embedded firmware development, register-level STM32 programming, and ESP32-based applications. I'm actively seeking Embedded Firmware Engineer roles.
 
-## 🧠 About Me
-- 🎓 MTech in VLSI & Embedded Systems  
-- ⚡ Passionate about Embedded AI, Edge Computing & Intelligent Devices  
-- 🛠️ Building real-world AI + Hardware systems  
-- 🎯 Target: Embedded AI / Firmware Engineer roles  
+## Technical Skills
 
----
+- **Languages:** C, Embedded C, C++, Python, MATLAB
+- **Microcontrollers:** STM32, ESP32, Arduino
+- **Peripherals:** GPIO, ADC, PWM, Timers, Interrupts
+- **Protocols:** UART, SPI, I2C
+- **Tools:** Keil, STM32CubeIDE, Wokwi, Git
 
-## 🔥 Featured Projects
+## Featured Firmware Projects
 
-### 🚀 Edge AI Vision System
-- Real-time object detection on edge device  
-- TensorFlow Lite / OpenCV deployment  
-- Optimized for low latency and power  
+### Integrated UART + SPI + I2C Monitoring System
+- ESP32-based embedded firmware project
+- Integrated communication monitoring using UART, SPI and I2C
+- Developed during Mora Core Technologies Internship
 
-### 💪 EMG-Based Human Control System
-- Signal processing using MATLAB  
-- Control systems using human muscle signals  
-- STM32 integration  
+### STM32 Register-Level Device Drivers
+- GPIO
+- UART
+- SPI
+- I2C
+- Timers
 
-### 🧠 TinyML Smart Sensor
-- AI model deployed on microcontroller  
-- Low-power intelligent sensing system  
+### Embedded C Practice Projects
+- GPIO LED Controller
+- Non-blocking LED Blinker
+- ADC Monitor
+- PWM Brightness Controller
+- Interrupt Event Counter
+- UART, SPI and I2C Protocol Experiments
 
----
+## Academic Project
 
-## 🛠️ Tech Stack
+### Distributed Coverage Path Planning for Surveillance
+- MATLAB simulation using Q-learning
+- Grid-based autonomous navigation with obstacle avoidance
 
-### Embedded
-- STM32, ESP32, Arduino  
-- Embedded C / C++  
-- UART, SPI, I2C, CAN  
+## Connect
 
-### AI / ML
-- Python  
-- TensorFlow Lite  
-- TinyML  
-- OpenCV  
-
-### Tools
-- MATLAB  
-- Git & GitHub  
-- Linux  
-
----
-
-## 📊 GitHub Stats
-![Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME)
-
----
-
-## 🌐 Connect With Me
 - LinkedIn: https://www.linkedin.com/in/yuktha-deepthi-c-85a24219b
-- Email: yukthadeepthic@gmail.com
-
----
-
-## ⚡ Currently Building
-- Edge AI Vision System  
-- Embedded TinyML Systems  
-- EMG-Based Human Interface
+- GitHub: https://github.com/yukthadeepthi123
